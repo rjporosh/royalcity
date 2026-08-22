@@ -51,7 +51,11 @@
     "dev": "concurrently \"node server/server.js\" \"vite\"",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "npm run dev"
+    "start": "npm run dev",
+    "blockchain:compile": "node scripts/compile.js",
+    "blockchain:node": "hardhat node",
+    "blockchain:deploy": "node scripts/deploy.js",
+    "test:blockchain": "node --test server/tests/blockchain.test.js"
   },
   "eslintConfig": {
     "extends": [
@@ -77,10 +81,12 @@
     "autoprefixer": "^10.4.21",
     "buffer": "^6.0.3",
     "crypto-browserify": "^3.12.0",
+    "hardhat": "^2.22.19",
     "https-browserify": "^1.0.0",
     "os-browserify": "^0.3.0",
     "postcss": "^8.5.6",
     "process": "^0.11.10",
+    "solc": "^0.8.24",
     "stream-browserify": "^3.0.0",
     "stream-http": "^3.2.0",
     "tailwindcss": "^3.4.18",
