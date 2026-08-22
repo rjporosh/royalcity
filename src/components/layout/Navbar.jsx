@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FiMenu, FiX } from 'react-icons/fi';
+import ConnectWalletButton from '../wallet/ConnectWalletButton';
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -38,11 +39,7 @@ function Navbar() {
                 {item.name}
               </Link>
             ))}
-            <button
-              className="btn"
-            >
-              Connect
-            </button>
+            <ConnectWalletButton className="btn" />
           </div>
 
           {/* Mobile menu button */}
@@ -71,12 +68,7 @@ function Navbar() {
                   {item.name}
                 </Link>
               ))}
-              <button
-                className="block px-3 py-2 text-base font-medium text-white bg-primary-600 hover:bg-primary-700"
-                onClick={() => setIsOpen(false)}
-              >
-                Connect
-              </button>
+              <ConnectWalletButton className="block w-full text-left px-3 py-2 text-base font-medium text-white bg-primary-600 hover:bg-primary-700" />
             </div>
           </div>
         )}
