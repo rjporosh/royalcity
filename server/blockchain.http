@@ -1,0 +1,22 @@
+### Blockchain status (RPC + contract + property count)
+GET http://localhost:4006/api/v1/blockchain/status
+
+###
+
+### Get all properties from the smart contract
+GET http://localhost:4006/api/v1/blockchain/properties
+
+###
+
+### Get a single property by id
+GET http://localhost:4006/api/v1/blockchain/properties/1
+
+###
+
+### Not found (id has no property on-chain)
+GET http://localhost:4006/api/v1/blockchain/properties/999
+
+###
+
+### Bad request (non-numeric id)
+GET http://localhost:4006/api/v1/blockchain/properties/abc
